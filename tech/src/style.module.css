@@ -1,0 +1,38 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #f5f5f0; color: #202421; font: 16px/1.5 Arial, sans-serif }
+a { color: inherit; text-underline-offset: 4px }
+.header { background: #202421; color: white }
+.header nav, .main { width: min(1050px,92%); margin: auto }
+.header nav, .row, .filters { display: flex; align-items: center; flex-wrap: wrap; gap: 16px }
+.header nav { padding: 18px 0 }
+.header a, .card, .action { text-decoration: none }
+.header a[aria-current], .header a:hover { color: #ffbf30 }
+.logo { margin-right: auto; font-size: 21px; font-weight: bold; letter-spacing: -.8px }
+.logo::before { content: '///'; color: #ffbf30; margin-right: 10px; font-weight: 900 }
+.main { padding: 46px 0 }
+.main h1 { font-size: clamp(32px,5vw,58px); letter-spacing: -.045em; line-height: 1.1; margin: 22px 0 12px }
+.main h2 { font-size: 28px; letter-spacing: -1px; margin: 10px 0 0 }
+.main p { color: #59605b; margin: 6px 0 24px }
+.main [role=alert] { color: #ad281b }
+.filters { margin: 32px 0 22px; gap: 8px }
+button, .action { display: inline-block; font: inherit; font-weight: bold; border: 0; border-radius: 8px; background: #ffbf30; padding: 11px 17px; color: #202421; cursor: pointer }
+button:hover, .action:hover, .card:hover b { background: #ffd675 }
+button:disabled { opacity: .6; cursor: wait }
+.filters button[aria-pressed=false] { background: #e6e7e1 }
+.grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(370px,100%),1fr)); gap: 18px }
+.card, .main form, .main article { padding: 26px; background: white; border-radius: 14px; border: 1px solid #dedfd9 }
+.card:hover { border-color: #b68b22 }
+.card small { text-transform: uppercase; letter-spacing: 1px; font-size: 12px; font-weight: bold }
+.card small::before { content: ''; display: inline-block; width: 10px; height: 10px; background: #ffbf30; margin-right: 8px }
+.row { justify-content: space-between }
+.card .row { border-top: 1px solid #eee; padding-top: 18px }
+.row b { background: #ffbf30; padding: 6px 13px; border-radius: 50%; font-size: 20px }
+.main article { margin-bottom: 12px }
+.main form { display: grid; gap: 18px; max-width: 430px; margin: 28px auto }
+.main input { width: 100%; margin-top: 6px; border: 1px solid #babeb9; border-radius: 7px; padding: 11px; font: inherit }
+@media(max-width:600px) {
+  .logo { width: 100% }
+  .main { padding-top: 16px }
+  .filters button { font-size: 14px; padding: 9px }
+  .card { padding: 18px }
+}
